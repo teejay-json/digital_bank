@@ -1,0 +1,41 @@
+name: digital_bank
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.7   # SVG support
+  pin_code_fields: ^8.0.0  # OTP input fields
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/Android.svg
+    - assets/Android1.svg
+    - assets/Android2.svg
+    - assets/Android3.svg
+    - assets/Android4.svg
+    - assets/shield.svg
+    - assets/Dashboard.svg
+    - assets/transfer.svg
+    - assets/cards.svg
+    - assets/savings.svg
+    - assets/settings.svg
+    - assets/Withdrawal.svg
+    - assets/Transfers.svg
+    - assets/Deposit.svg
+    - assets/icons/
